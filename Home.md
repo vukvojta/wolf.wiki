@@ -1,5 +1,5 @@
 ### Welcome to the wolf wiki!
 
-![Application Diagram](images/wolf.png)
+![Application Diagram](/vukvojta/wolf/wiki/images/wolf.png)
 
 * Router
